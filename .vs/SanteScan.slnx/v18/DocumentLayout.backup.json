@@ -1,0 +1,228 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jeyap\\SanteScan\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D63C9ADC-8AEC-211F-C545-696E361F8659}|SanteScan.Api\\SanteScan.Api.csproj|c:\\users\\jeyap\\santescan\\santescan.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D63C9ADC-8AEC-211F-C545-696E361F8659}|SanteScan.Api\\SanteScan.Api.csproj|solutionrelative:santescan.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D63C9ADC-8AEC-211F-C545-696E361F8659}|SanteScan.Api\\SanteScan.Api.csproj|c:\\users\\jeyap\\santescan\\santescan.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D63C9ADC-8AEC-211F-C545-696E361F8659}|SanteScan.Api\\SanteScan.Api.csproj|solutionrelative:santescan.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D63C9ADC-8AEC-211F-C545-696E361F8659}|SanteScan.Api\\SanteScan.Api.csproj|c:\\users\\jeyap\\santescan\\santescan.api\\services\\ocrservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D63C9ADC-8AEC-211F-C545-696E361F8659}|SanteScan.Api\\SanteScan.Api.csproj|solutionrelative:santescan.api\\services\\ocrservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D63C9ADC-8AEC-211F-C545-696E361F8659}|SanteScan.Api\\SanteScan.Api.csproj|c:\\users\\jeyap\\santescan\\santescan.api\\santescan.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D63C9ADC-8AEC-211F-C545-696E361F8659}|SanteScan.Api\\SanteScan.Api.csproj|solutionrelative:santescan.api\\santescan.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D63C9ADC-8AEC-211F-C545-696E361F8659}|SanteScan.Api\\SanteScan.Api.csproj|c:\\users\\jeyap\\santescan\\santescan.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D63C9ADC-8AEC-211F-C545-696E361F8659}|SanteScan.Api\\SanteScan.Api.csproj|solutionrelative:santescan.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D63C9ADC-8AEC-211F-C545-696E361F8659}|SanteScan.Api\\SanteScan.Api.csproj|c:\\users\\jeyap\\santescan\\santescan.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D63C9ADC-8AEC-211F-C545-696E361F8659}|SanteScan.Api\\SanteScan.Api.csproj|solutionrelative:santescan.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D63C9ADC-8AEC-211F-C545-696E361F8659}|SanteScan.Api\\SanteScan.Api.csproj|c:\\users\\jeyap\\santescan\\santescan.api\\services\\aiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D63C9ADC-8AEC-211F-C545-696E361F8659}|SanteScan.Api\\SanteScan.Api.csproj|solutionrelative:santescan.api\\services\\aiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D63C9ADC-8AEC-211F-C545-696E361F8659}|SanteScan.Api\\SanteScan.Api.csproj|c:\\users\\jeyap\\santescan\\santescan.api\\controllers\\analysescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D63C9ADC-8AEC-211F-C545-696E361F8659}|SanteScan.Api\\SanteScan.Api.csproj|solutionrelative:santescan.api\\controllers\\analysescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D63C9ADC-8AEC-211F-C545-696E361F8659}|SanteScan.Api\\SanteScan.Api.csproj|c:\\users\\jeyap\\santescan\\santescan.api\\services\\analysisworkflow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D63C9ADC-8AEC-211F-C545-696E361F8659}|SanteScan.Api\\SanteScan.Api.csproj|solutionrelative:santescan.api\\services\\analysisworkflow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D63C9ADC-8AEC-211F-C545-696E361F8659}|SanteScan.Api\\SanteScan.Api.csproj|c:\\users\\jeyap\\santescan\\santescan.api\\services\\analysisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D63C9ADC-8AEC-211F-C545-696E361F8659}|SanteScan.Api\\SanteScan.Api.csproj|solutionrelative:santescan.api\\services\\analysisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D63C9ADC-8AEC-211F-C545-696E361F8659}|SanteScan.Api\\SanteScan.Api.csproj|c:\\users\\jeyap\\santescan\\santescan.api\\models\\analysis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D63C9ADC-8AEC-211F-C545-696E361F8659}|SanteScan.Api\\SanteScan.Api.csproj|solutionrelative:santescan.api\\models\\analysis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D63C9ADC-8AEC-211F-C545-696E361F8659}|SanteScan.Api\\SanteScan.Api.csproj|c:\\users\\jeyap\\santescan\\santescan.api\\services\\interfaces\\ianalysisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D63C9ADC-8AEC-211F-C545-696E361F8659}|SanteScan.Api\\SanteScan.Api.csproj|solutionrelative:santescan.api\\services\\interfaces\\ianalysisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IAnalysisService.cs",
+              "DocumentMoniker": "C:\\Users\\Jeyap\\SanteScan\\SanteScan.Api\\Services\\Interfaces\\IAnalysisService.cs",
+              "RelativeDocumentMoniker": "SanteScan.Api\\Services\\Interfaces\\IAnalysisService.cs",
+              "ToolTip": "C:\\Users\\Jeyap\\SanteScan\\SanteScan.Api\\Services\\Interfaces\\IAnalysisService.cs",
+              "RelativeToolTip": "SanteScan.Api\\Services\\Interfaces\\IAnalysisService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T07:02:43.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Jeyap\\SanteScan\\SanteScan.Api\\Models\\User.cs",
+              "RelativeDocumentMoniker": "SanteScan.Api\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Jeyap\\SanteScan\\SanteScan.Api\\Models\\User.cs",
+              "RelativeToolTip": "SanteScan.Api\\Models\\User.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T06:57:31.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Jeyap\\SanteScan\\SanteScan.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "SanteScan.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Jeyap\\SanteScan\\SanteScan.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "SanteScan.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-19T06:11:24.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AnalysesController.cs",
+              "DocumentMoniker": "C:\\Users\\Jeyap\\SanteScan\\SanteScan.Api\\Controllers\\AnalysesController.cs",
+              "RelativeDocumentMoniker": "SanteScan.Api\\Controllers\\AnalysesController.cs",
+              "ToolTip": "C:\\Users\\Jeyap\\SanteScan\\SanteScan.Api\\Controllers\\AnalysesController.cs",
+              "RelativeToolTip": "SanteScan.Api\\Controllers\\AnalysesController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAwwCAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T20:03:17.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AnalysisWorkflow.cs",
+              "DocumentMoniker": "C:\\Users\\Jeyap\\SanteScan\\SanteScan.Api\\Services\\AnalysisWorkflow.cs",
+              "RelativeDocumentMoniker": "SanteScan.Api\\Services\\AnalysisWorkflow.cs",
+              "ToolTip": "C:\\Users\\Jeyap\\SanteScan\\SanteScan.Api\\Services\\AnalysisWorkflow.cs",
+              "RelativeToolTip": "SanteScan.Api\\Services\\AnalysisWorkflow.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAwwEYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T19:59:28.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AiService.cs",
+              "DocumentMoniker": "C:\\Users\\Jeyap\\SanteScan\\SanteScan.Api\\Services\\AiService.cs",
+              "RelativeDocumentMoniker": "SanteScan.Api\\Services\\AiService.cs",
+              "ToolTip": "C:\\Users\\Jeyap\\SanteScan\\SanteScan.Api\\Services\\AiService.cs",
+              "RelativeToolTip": "SanteScan.Api\\Services\\AiService.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwAYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T19:46:06.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OcrService.cs",
+              "DocumentMoniker": "C:\\Users\\Jeyap\\SanteScan\\SanteScan.Api\\Services\\OcrService.cs",
+              "RelativeDocumentMoniker": "SanteScan.Api\\Services\\OcrService.cs",
+              "ToolTip": "C:\\Users\\Jeyap\\SanteScan\\SanteScan.Api\\Services\\OcrService.cs",
+              "RelativeToolTip": "SanteScan.Api\\Services\\OcrService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAowBgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T19:40:18.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AnalysisService.cs",
+              "DocumentMoniker": "C:\\Users\\Jeyap\\SanteScan\\SanteScan.Api\\Services\\AnalysisService.cs",
+              "RelativeDocumentMoniker": "SanteScan.Api\\Services\\AnalysisService.cs",
+              "ToolTip": "C:\\Users\\Jeyap\\SanteScan\\SanteScan.Api\\Services\\AnalysisService.cs",
+              "RelativeToolTip": "SanteScan.Api\\Services\\AnalysisService.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAkwCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T16:08:33.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Jeyap\\SanteScan\\SanteScan.Api\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "SanteScan.Api\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Jeyap\\SanteScan\\SanteScan.Api\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "SanteScan.Api\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAiwBMAAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T15:33:25.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Analysis.cs",
+              "DocumentMoniker": "C:\\Users\\Jeyap\\SanteScan\\SanteScan.Api\\Models\\Analysis.cs",
+              "RelativeDocumentMoniker": "SanteScan.Api\\Models\\Analysis.cs",
+              "ToolTip": "C:\\Users\\Jeyap\\SanteScan\\SanteScan.Api\\Models\\Analysis.cs",
+              "RelativeToolTip": "SanteScan.Api\\Models\\Analysis.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T15:31:01.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Jeyap\\SanteScan\\SanteScan.Api\\Program.cs",
+              "RelativeDocumentMoniker": "SanteScan.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Jeyap\\SanteScan\\SanteScan.Api\\Program.cs",
+              "RelativeToolTip": "SanteScan.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T13:41:56.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SanteScan.Api",
+              "DocumentMoniker": "C:\\Users\\Jeyap\\SanteScan\\SanteScan.Api\\SanteScan.Api.csproj",
+              "RelativeDocumentMoniker": "SanteScan.Api\\SanteScan.Api.csproj",
+              "ToolTip": "C:\\Users\\Jeyap\\SanteScan\\SanteScan.Api\\SanteScan.Api.csproj",
+              "RelativeToolTip": "SanteScan.Api\\SanteScan.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-17T13:39:45.908Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
